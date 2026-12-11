@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FFF8E1&height=170&section=header&text=Olá,%20eu%20sou%20a%20Vitoria!&fontSize=34&fontColor=4E3B2B&fontAlignY=38" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FBF9EC&height=170&section=header&text=Olá,%20eu%20sou%20a%20Vitoria!&fontSize=34&fontColor=453729&fontAlignY=38" />
 
 ## Sobre mim
 
@@ -15,34 +15,37 @@ Estou me preparando para ser **desenvolvedora fullstack**, e cada projeto que co
 
 ## Estatísticas
 
-<p>
-  <img
-    align="left"
-    alt="GitHub Stats"
-    height="200"
-    src="https://github-readme-stats.vercel.app/api?username=VitoriaMascarenhas1200&show_icons=true&include_all_commits=true&locale=pt-br&bg_color=FFF8E1&title_color=705745&text_color=4E3B2B&icon_color=5E7352&border_color=CDCBB5"
-  />
-  <img
-    align="left"
-    alt="Tecnologias"
-    height="200"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=VitoriaMascarenhas1200&layout=compact&langs_count=9&custom_title=Tecnologias&bg_color=FFF8E1&title_color=705745&text_color=4E3B2B&border_color=CDCBB5"
-  />
-</p>
+<div align="center">
 
-<br clear="left" />
+<img
+  alt="Estatísticas do GitHub"
+  height="195"
+  src="https://SEU-ENDERECO.vercel.app/api?username=VitoriaMascarenhas1200&show_icons=true&include_all_commits=true&locale=pt-br&custom_title=Estat%C3%ADsticas%20do%20GitHub&bg_color=FBF9EC&title_color=57684B&text_color=453729&icon_color=9FB087&border_color=57684B"
+/>
+<img
+  alt="Tecnologias"
+  height="195"
+  src="https://SEU-ENDERECO.vercel.app/api/top-langs/?username=VitoriaMascarenhas1200&layout=compact&langs_count=9&custom_title=Tecnologias&bg_color=FBF9EC&title_color=57684B&text_color=453729&border_color=57684B"
+/>
 
-<img src="https://streak-stats.demolab.com?user=VitoriaMascarenhas1200&background=FFF8E1&ring=94755A&fire=5E7352&currStreakLabel=705745&sideLabels=4E3B2B&currStreakNum=4E3B2B&sideNums=4E3B2B&dates=9A9886&border=CDCBB5" />
+<br>
+
+<img
+  alt="Sequência de contribuições"
+  src="https://streak-stats.demolab.com?user=VitoriaMascarenhas1200&background=FBF9EC&ring=B08D68&fire=9FB087&currStreakLabel=57684B&sideLabels=453729&currStreakNum=453729&sideNums=453729&dates=B08D68&border=57684B"
+/>
+
+</div>
 
 <br>
 
 ## Contato
 
 <a href="https://www.linkedin.com/in/SEU_PERFIL/">
-  <img src="https://img.shields.io/badge/LinkedIn-705745?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-57684B?style=for-the-badge&logo=linkedin&logoColor=FBF9EC" />
 </a>
 <a href="mailto:SEU_EMAIL@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-5E7352?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gmail-B08D68?style=for-the-badge&logo=gmail&logoColor=FBF9EC" />
 </a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FFF8E1&height=110&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FBF9EC&height=110&section=footer" />
