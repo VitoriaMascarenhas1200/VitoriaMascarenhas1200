@@ -15,14 +15,24 @@ Estou me preparando para ser **desenvolvedora fullstack**, e cada projeto que co
 
 ## Estatísticas
 
-<div align="center">
+<p>
+  <img
+    align="left"
+    alt="GitHub Stats"
+    height="200"
+    src="https://github-readme-stats.vercel.app/api?username=VitoriaMascarenhas1200&show_icons=true&include_all_commits=true&locale=pt-br&bg_color=FFF8E1&title_color=705745&text_color=4E3B2B&icon_color=5E7352&border_color=CDCBB5"
+  />
+  <img
+    align="left"
+    alt="Tecnologias"
+    height="200"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=VitoriaMascarenhas1200&layout=compact&langs_count=9&custom_title=Tecnologias&bg_color=FFF8E1&title_color=705745&text_color=4E3B2B&border_color=CDCBB5"
+  />
+</p>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=VitoriaMascarenhas1200&show_icons=true&include_all_commits=true&bg_color=FFF8E1&title_color=705745&text_color=4E3B2B&icon_color=5E7352&border_color=CDCBB5" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VitoriaMascarenhas1200&layout=compact&bg_color=FFF8E1&title_color=705745&text_color=4E3B2B&border_color=CDCBB5" />
+<br clear="left" />
 
 <img src="https://streak-stats.demolab.com?user=VitoriaMascarenhas1200&background=FFF8E1&ring=94755A&fire=5E7352&currStreakLabel=705745&sideLabels=4E3B2B&currStreakNum=4E3B2B&sideNums=4E3B2B&dates=9A9886&border=CDCBB5" />
-
-</div>
 
 <br>
 
