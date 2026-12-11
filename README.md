@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=F5EFE6,E3D5C0,C9D3B8&height=170&section=header&text=Olá,%20eu%20sou%20a%20Vitoria!&fontSize=34&fontColor=5C4033&fontAlignY=38" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FAF6F0&height=170&section=header&text=Olá,%20eu%20sou%20a%20Vitoria!&fontSize=34&fontColor=5C4033&fontAlignY=38" />
 
 <div align="center">
 
@@ -15,7 +15,7 @@ Estou me preparando para ser **desenvolvedora fullstack**, e cada projeto que co
 
 ### ✨ Minhas Skills
 
-<img src="https://skillicons.dev/icons?i=html,css,js,angular,mysql,git,github,vscode,figma&theme=light&perline=9" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,mysql,git,github,vscode,figma&theme=dark&perline=10" />
 
 <br><br>
 
@@ -39,4 +39,4 @@ Estou me preparando para ser **desenvolvedora fullstack**, e cada projeto que co
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=C9D3B8,E3D5C0,F5EFE6&height=110&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FAF6F0&height=110&section=footer" />
