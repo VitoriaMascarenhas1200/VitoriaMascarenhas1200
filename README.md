@@ -20,12 +20,12 @@ Estou me preparando para ser **desenvolvedora fullstack**, e cada projeto que co
 <img
   alt="Estatísticas do GitHub"
   height="195"
-  src="https://SEU-ENDERECO.vercel.app/api?username=VitoriaMascarenhas1200&show_icons=true&include_all_commits=true&locale=pt-br&custom_title=Estat%C3%ADsticas%20do%20GitHub&bg_color=FBF9EC&title_color=57684B&text_color=453729&icon_color=9FB087&border_color=57684B"
+  src="https://github-readme-stats.vercel.app/api?username=VitoriaMascarenhas1200&show_icons=true&include_all_commits=true&locale=pt-br&custom_title=Estat%C3%ADsticas%20do%20GitHub&bg_color=FBF9EC&title_color=57684B&text_color=453729&icon_color=9FB087&border_color=57684B"
 />
 <img
   alt="Tecnologias"
   height="195"
-  src="https://SEU-ENDERECO.vercel.app/api/top-langs/?username=VitoriaMascarenhas1200&layout=compact&langs_count=9&custom_title=Tecnologias&bg_color=FBF9EC&title_color=57684B&text_color=453729&border_color=57684B"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=VitoriaMascarenhas1200&layout=compact&langs_count=9&custom_title=Tecnologias&bg_color=FBF9EC&title_color=57684B&text_color=453729&border_color=57684B"
 />
 
 <br>
@@ -41,10 +41,10 @@ Estou me preparando para ser **desenvolvedora fullstack**, e cada projeto que co
 
 ## Contato
 
-<a href="https://www.linkedin.com/in/SEU_PERFIL/">
+<a href="[https://www.linkedin.com/in/SEU_PERFIL/](https://www.linkedin.com/in/vitoria-mascarenhas-0aa49238a/)">
   <img src="https://img.shields.io/badge/LinkedIn-57684B?style=for-the-badge&logo=linkedin&logoColor=FBF9EC" />
 </a>
-<a href="mailto:SEU_EMAIL@gmail.com">
+<a href="mailto:vitoria.mascarenhas1200@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-B08D68?style=for-the-badge&logo=gmail&logoColor=FBF9EC" />
 </a>
 
