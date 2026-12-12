@@ -17,7 +17,7 @@ Estou me preparando para ser **desenvolvedora fullstack**, e cada projeto que co
 
 <div align="center">
 
-<img alt="Estatísticas do GitHub" src="github-readme-stats.vercel.app/api?username=VitoriaMascarenhas1200&show_icons=true&include_all_commits=true&locale=pt-br&custom_title=Estat%C3%ADsticas%20do%20GitHub&card_width=420&line_height=20&bg_color=FBF9EC&title_color=57684B&text_color=453729&icon_color=9FB087&border_color=57684B" /><img alt="Tecnologias" src="github-readme-stats.vercel.app/api/top-langs/?username=VitoriaMascarenhas1200&layout=compact&langs_count=6&custom_title=Tecnologias&card_width=420&bg_color=FBF9EC&title_color=57684B&text_color=453729&border_color=57684B" />
+<img alt="Estatísticas do GitHub" src="https: //github-readme-stats.vercel.app/api?username=VitoriaMascarenhas1200&show_icons=true&include_all_commits=true&locale=pt-br&custom_title=Estat%C3%ADsticas%20do%20GitHub&card_width=420&line_height=20&bg_color=FBF9EC&title_color=57684B&text_color=453729&icon_color=9FB087&border_color=57684B" /><img alt="Tecnologias" src="https: //github-readme-stats.vercel.app/api/top-langs/?username=VitoriaMascarenhas1200&layout=compact&langs_count=6&custom_title=Tecnologias&card_width=420&bg_color=FBF9EC&title_color=57684B&text_color=453729&border_color=57684B" />
 
 <br>
 
